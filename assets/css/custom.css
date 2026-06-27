@@ -1,0 +1,289 @@
+@font-face {
+    font-family: 'grinddemolished';
+    src: url('../fonts/grind_demolished-webfont.woff2') format('woff2'),
+         url('../fonts/grind_demolished-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+#textTyped{
+	background: linear-gradient(91deg, #f70354 0%, #0074fd 100%);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: rgba(0, 0, 0, 0)
+
+}
+.typed-cursor{
+	display: none;
+}
+.circle-image-background {
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 40px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #adddcd; /* Set background color if needed */
+}
+
+.circle-image-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.circle-image-background2 {
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 40px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #adddcd; /* Set background color if needed */
+}
+
+.circle-image-background2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.circle-image-background3 {
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 40px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #adddcd; /* Set background color if needed */
+}
+
+.circle-image-background3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.circle-image-background4 {
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 40px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #adddcd; /* Set background color if needed */
+}
+
+.circle-image-background4 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.circle-image-background5 {
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 40px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #adddcd; /* Set background color if needed */
+}
+
+.circle-image-background5 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.circle-image-background_address{
+    display: inline-block;
+    width: 40px; /* Adjust the width as needed */
+    height: 28px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(91deg, #03f757 0%, #21a283 100%);
+}
+.circle-image-background_address i{
+    padding: 6px;
+}
+@media only screen and (max-width: 767px) {
+    .circle-image-background_address {
+        width: 32px; /* Adjust the width for small devices */
+        height: 32px; /* Adjust the height for small devices */
+    }
+    .circle-image-background_address i{
+    padding: 8px;
+}
+
+}
+.circle-image-background_address2{
+    display: inline-block;
+    width: 31px; /* Adjust the width as needed */
+    height: 31px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(91deg, #f292a0 0%, #ea8959 100%);
+}
+.circle-image-background_address2 i{
+    padding: 8px;
+}
+.circle-image-background_address3{
+    display: inline-block;
+    width: 31px; /* Adjust the width as needed */
+    height: 31px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(91deg, #03e0f7 0%, #c8e6de 100%);
+}
+.circle-image-background_address3 i{
+    padding: 8px;
+}
+.circle-image-background_address4{
+    display: inline-block;
+    width: 31px; /* Adjust the width as needed */
+    height: 31px; /* Adjust the height as needed */
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(91deg, #f70303 0%, #d078ba 100%);
+}
+.circle-image-background_address4    i{
+    padding: 8px;
+}
+.fa-briefcase,.fa-location-dot
+,.fa-phone,.fa-envelope{
+    color: #171b20;
+}
+@media only screen and (max-width: 600px) {
+  .footer .footer__content h2{
+    font-size: 14px; 
+    color:white;
+ /*   background: linear-gradient(91deg, #f70354 0%, #0074fd 100%);*/
+	/*background-clip: text;*/
+	/*-webkit-background-clip: text;*/
+	/*-webkit-text-fill-color: rgba(0, 0, 0, 0)*/
+  }
+  .footer .footer__content h2 a {
+	display: inline;
+	border-bottom: 3px solid #35d289;
+	/*padding: 16px 0px;*/
+	/*background: linear-gradient(91deg, #f70354 0%, #0074fd 100%);*/
+	/*background-clip: text;*/
+	/*-webkit-background-clip: text;*/
+	/*-webkit-text-fill-color: rgba(0, 0, 0, 0)*/
+}
+}
+
+  .span-block {
+    /* Your span styles here */
+  }
+
+  /* Additional styles for the image */
+  .SmartBTR {
+    max-width: 252px;
+    height: auto; /* Maintain the aspect ratio */
+    margin-left: 10px; /* Adjust the spacing between the span and the image */
+  }
+   @media screen and (max-width: 767px) {
+  .stack span {
+    font-size: 25px;
+  }
+}
+
+.stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  /*font-size: 25px;*/
+  font-family: 'grinddemolished';
+  color: #13f5e2;
+}
+
+.stack span {
+  font-weight: bold;
+  grid-row-start: 1;
+  grid-column-start: 1;
+  /*font-size: 4rem;*/
+  --stack-height: calc(100% / var(--stacks) - 1px);
+  --inverse-index: calc(calc(var(--stacks) - 1) - var(--index));
+  --clip-top: calc(var(--stack-height) * var(--index));
+  --clip-bottom: calc(var(--stack-height) * var(--inverse-index));
+  clip-path: inset(var(--clip-top) 0 var(--clip-bottom) 0);
+  animation:
+    stack 340ms cubic-bezier(.46, .29, 0, 1.24) 1 backwards calc(var(--index) * 10ms),
+    glitch 0.1s linear infinite 0.1s alternate-reverse;
+  /*font-size: 35px;*/
+}
+
+.stack span:nth-child(odd) { --glitch-translate: 8px; }
+.stack span:nth-child(even) { --glitch-translate: -8px; }
+
+@keyframes stack {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%);
+    text-shadow: -2px 3px 0 red, 2px -3px 0 blue;
+  }
+  60% {
+    opacity: 0.5;
+    transform: translateX(50%);
+  }
+  80% {
+    transform: none;
+    opacity: 1;
+    text-shadow: 2px -3px 0 red, -2px 3px 0 blue;
+  }
+  100% {
+    text-shadow: none;
+  }
+}
+
+@keyframes glitch {
+  0% {
+    text-shadow: -2px 3px 0 red, 2px -3px 0 blue;
+    transform: translate(var(--glitch-translate));
+  }
+  8% {
+    text-shadow: 2px -3px 0 red, -2px 3px 0 blue;
+  }
+  9%, 100% {  text-shadow: none; transform: none; }
+}
+.btn-loading::after {
+            content: '';
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 4px solid #ffffff;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Add your styles for the toast message here */
+        /* Add your styles for the toast message here */
+.toast {
+    display: none;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+       .form-cta button,
+.form-cta i {
+    display: inline-block; 
+    vertical-align: middle; 
+}
+
+@media (max-width: 767px) {
+    .form-cta button,
+    .form-cta i {
+        display: block;
+    }
+}
+
+         @media only screen and (max-width: 600px) {
+    .error-message {
+      margin-top: 20px;
+      font-family: 'Montserrat';
+      font-style:normal;
+    }
+  }
